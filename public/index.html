@@ -1,42 +1,56 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#070b14">
-  <meta name="description" content="WINTOX HUB — discover movies and series.">
-  <title>WINTOX HUB — Movies & Series</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
-</head>
-<body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <header class="topbar">
-    <a class="brand" href="#" aria-label="WINTOX HUB home"><span class="brand-mark">W</span><span>WINTOX<span class="brand-accent"> HUB</span></span></a>
-    <nav class="nav"><a class="active" href="#home">Home</a><a href="#movies">Movies</a><a href="#series">Web Series</a><a href="#genres">Genres</a></nav>
-    <div class="top-actions"><label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search titles..." aria-label="Search titles"></label><button class="admin-button" id="adminOpen">Admin Studio</button><button class="menu-button" id="menuButton" aria-label="Open menu">☰</button></div>
-  </header>
-  <main id="home">
-    <section class="hero">
-      <div class="hero-copy">
-        <div class="eyebrow"><i></i> THE NEXT FRAME STARTS HERE</div>
-        <p class="hero-kicker">WELCOME TO THE NEW ERA</p>
-        <h1>Stories worth<br><span>staying up for.</span></h1>
-        <p class="hero-description">Explore movies and series in one cinematic destination. Discover your next favourite story.</p>
-        <div class="hero-buttons"><a class="primary-button" href="#movies">Explore collection <b>↗</b></a><a class="secondary-button" href="#series">Browse series</a></div>
-        <div class="hero-stats"><div><strong>01</strong><small>YOUR NEXT<br>FAVOURITE</small></div><div><strong>∞</strong><small>WORLDS TO<br>DISCOVER</small></div><div><strong>4K</strong><small>CINEMATIC<br>EXPERIENCE</small></div></div>
-      </div>
-      <div class="hero-art" aria-label="Abstract cinematic artwork"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="poster-stack"><div class="poster poster-back">W<span>H</span></div><div class="poster poster-front"><div class="poster-glow"></div><small>WINTOX ORIGINAL</small><strong>BEYOND<br>THE FRAME</strong><em>COMING INTO FOCUS</em></div></div><div class="floating-tag tag-top">✦ CURATED STORIES</div><div class="floating-tag tag-bottom">SCROLL TO EXPLORE <span>↓</span></div></div>
-    </section>
-    <section class="ticker"><span>DISCOVER</span><b>✦</b><span>WATCH</span><b>✦</b><span>EXPERIENCE</span><b>✦</b><span>REPEAT</span><b>✦</b><span>DISCOVER</span></section>
-    <section class="section" id="movies"><div class="section-heading"><div><p class="eyebrow">HANDPICKED FOR YOU</p><h2>Trending <span>now</span></h2></div><a href="#catalog">Explore all <b>↗</b></a></div><div class="filter-row" id="filters"><button class="filter active" data-filter="All">All titles</button><button class="filter" data-filter="Action">Action</button><button class="filter" data-filter="Drama">Drama</button><button class="filter" data-filter="Sci-Fi">Sci-Fi</button><button class="filter" data-filter="Thriller">Thriller</button></div><div class="catalog-grid" id="catalog"></div></section>
-    <section class="wide-promo" id="series"><div><p class="eyebrow">YOUR NEXT BINGE AWAITS</p><h2>One episode<br>is never enough.</h2><p>Explore series, seasons and episode guides.</p></div><a class="primary-button" href="#catalog">Discover series ↗</a></section>
-    <section class="section genres-section" id="genres"><div class="section-heading"><div><p class="eyebrow">FIND YOUR MOOD</p><h2>Explore by <span>genre</span></h2></div></div><div class="genre-grid"><button data-filter="Action">ACTION <span>↗</span></button><button data-filter="Drama">DRAMA <span>↗</span></button><button data-filter="Sci-Fi">SCI-FI <span>↗</span></button><button data-filter="Thriller">THRILLER <span>↗</span></button></div></section>
-  </main>
-  <footer><a class="brand" href="#"><span class="brand-mark">W</span><span>WINTOX<span class="brand-accent"> HUB</span></span></a><p>Stories worth staying up for.</p><small>© <span id="year"></span> WINTOX HUB. All rights reserved.</small></footer>
-  <div class="modal" id="detailModal" aria-hidden="true"><div class="modal-card"><button class="modal-close" data-close>×</button><div class="detail-art" id="detailArt"></div><div class="detail-copy"><p class="eyebrow" id="detailType">MOVIE</p><h2 id="detailTitle"></h2><p class="detail-meta" id="detailMeta"></p><p id="detailDescription"></p><div class="detail-actions"><button class="primary-button" id="watchButton">Watch options ↗</button><button class="secondary-button" id="downloadButton">Download options</button></div><small class="notice">Demo catalogue: add only authorized media links in your production database.</small></div></div></div>
-  <div class="modal" id="adminModal" aria-hidden="true"><div class="admin-card"><button class="modal-close" data-close>×</button><p class="eyebrow">CONTENT MANAGEMENT</p><h2>Admin <span>Studio</span></h2><p>This is a front-end preview only. Secure admin login and database publishing will be connected in the next setup stage.</p><div class="admin-preview"><div><b id="adminCount">0</b><small>DEMO TITLES</small></div><div><b>Cloud</b><small>BACKEND PENDING</small></div><div><b>Secure</b><small>AUTH REQUIRED</small></div></div><button class="secondary-button" data-close>Back to website</button></div></div>
-  <script src="/app.js"></script>
-</body></html>
+WWINTOX HUB
+HomeMoviesWeb SeriesGenres
+⌕Admin Studio☰
+THE NEXT FRAME STARTS HERE
+WELCOME TO THE NEW ERA
+Stories worth staying up for.
+Explore movies and series in one cinematic destination. Discover your next favourite story.
+Explore collection ↗Browse series
+01YOUR NEXT
+FAVOURITE
+∞WORLDS TO
+DISCOVER
+4KCINEMATIC
+EXPERIENCE
+
+
+
+WH
+
+WINTOX ORIGINALBEYOND
+THE FRAMECOMING INTO FOCUS
+✦ CURATED STORIES
+SCROLL TO EXPLORE ↓
+
+DISCOVER✦WATCH✦EXPERIENCE✦REPEAT✦DISCOVER
+HANDPICKED FOR YOU
+Trending now
+Explore all ↗
+All titlesActionDramaSci-FiThriller
+
+YOUR NEXT BINGE AWAITS
+One episode is never enough.
+Explore series, seasons and episode guides.
+Discover series ↗
+FIND YOUR MOOD
+Explore by genre
+ACTION ↗DRAMA ↗SCI-FI ↗THRILLER ↗
+WWINTOX HUB
+Stories worth staying up for.
+© WINTOX HUB. All rights reserved.
+×
+
+MOVIE
+
+
+
+Watch options ↗Download options
+Demo catalogue: add only authorized media links in your production database.
+×
+CONTENT MANAGEMENT
+Admin Studio
+This is a front-end preview only. Secure admin login and database publishing will be connected in the next setup stage.
+0DEMO TITLES
+CloudBACKEND PENDING
+SecureAUTH REQUIRED
+Back to website
